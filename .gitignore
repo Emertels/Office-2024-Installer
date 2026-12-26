@@ -1,0 +1,5 @@
+*.zip
+*.log
+Office/
+Thumbs.db
+desktop.ini
