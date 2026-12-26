@@ -10,7 +10,6 @@
 ![Licença](https://img.shields.io/badge/Licen%C3%A7a-MIT-green?style=for-the-badge)
 ![Plataforma](https://img.shields.io/badge/Plataforma-Windows%2010%20%7C%2011-0078D4?style=for-the-badge)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?style=for-the-badge)
-![Idioma do Script](https://img.shields.io/badge/Interface-PT--BR-2ea44f?style=for-the-badge)
 
 </div>
 
@@ -109,13 +108,5 @@ Entusiasta de tecnologia, informática, jogos, manutenção de sistemas e tradu�
 [![YouTube](https://img.shields.io/badge/YouTube-Emerson_Teles-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@emersonteles2379)
 [![Telegram](https://img.shields.io/badge/Telegram-Aplicativos%20Mods-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/apksmodsandroid)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Apoiar%20Projeto-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/emertels)
-
-</div>
-
----
-
-<div align="center">
-
-**🌐 Idiomas / Languages:** [Português (Brasil)](README.md) • [English](README-EN.md)
 
 </div>
